@@ -1,0 +1,20 @@
+name: li6800_ms
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - jupyter
+  - jupyterlab
+  - numpy
+  - pandas
+  - scipy
+  - matplotlib
+  - seaborn
+  - openpyxl          # read LI-6800 Excel exports
+  - xlrd              # legacy .xls support
+  - statsmodels
+  - scikit-learn
+  - pip
+  - pip:
+    - spectral        # hyperspectral image/data handling (optional)
