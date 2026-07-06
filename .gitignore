@@ -21,9 +21,15 @@ env/
 venv/
 *.conda
 
+# Data archives (upload to Zenodo, not GitHub)
+*.7z
+*.zip
+*.tar.gz
+
 # Data — keep folder structure but ignore large/raw files
 data/raw/*
 data/processed/*
+data/processed_v*/
 !data/raw/.gitkeep
 !data/processed/.gitkeep
 
