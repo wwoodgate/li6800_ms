@@ -16,17 +16,20 @@ li6800_ms/
     └── tables/       # exported tables (not tracked by git)
 ```
 
+## Data
+See Zenodo 'data' zip file 10.5281/zenodo.21229767 and unzip. Can replace current 'data' folder as it is empty.
+
 ## Pipeline notebooks
 
 | Notebook | Purpose |
 |----------|---------|
 | `01_parse_raw.ipynb` | Parse and standardise raw LI-6800 and spectrometer files |
-| `02_qc.ipynb` | Quality control, flagging, and filtering |
-| `03_merge.ipynb` | Merge gas exchange and spectral datasets by sample ID / timestamp |
-| `04_spectral_indices.ipynb` | Calculate reflectance indices and traits |
-| `05_curve_fitting.ipynb` | Fit A/Ci, light-response, or other physiological curves |
-| `06_statistics.ipynb` | Statistical analyses for the manuscript |
-| `07_figures.ipynb` | Generate manuscript figures |
+| `02_qc_co2_curves.ipynb` | Quality contro CO2 curves |
+| `03_qc_lrc.ipynb` | QC LRC curves |
+| `04_trim.ipynb` | Trim spectral data from v1 to v2 |
+| `05_sif_yield.ipynb` | Produce SIF figures|
+| `06_tripri.ipynb` | Statistical analyses for the manuscript using reflectance and transmittance |
+
 
 ## Setup
 
