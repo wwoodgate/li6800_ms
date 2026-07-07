@@ -17,7 +17,7 @@ li6800_ms/
 ```
 
 ## Data
-See Zenodo 'data' zip file 10.5281/zenodo.21229767 and unzip. Can replace current 'data' folder as it is empty.
+See Zenodo 'data' zip file https://doi.org/10.5281/zenodo.21229767 and unzip. Can replace current 'data' folder as it is empty.
 
 ## Pipeline notebooks
 
